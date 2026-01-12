@@ -1,6 +1,6 @@
 # Hi
 
-Developer working on browser extensions and web tools.
+Developer working on browser extensions, automation, and whatever catches my interest.
 
 ## Recent Work
 
